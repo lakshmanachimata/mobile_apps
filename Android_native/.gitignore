@@ -1,0 +1,34 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build
+build/
+app/build/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Crash / logs
+*.log
+*.hprof
+
+# Signing
+*.jks
+*.keystore
+!debug.keystore
+key.properties
+google-services.json
+
+# OS
+.DS_Store
